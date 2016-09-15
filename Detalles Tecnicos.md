@@ -31,9 +31,9 @@ Las hojas técnicas de cada componente nos proveen información suficiente para 
 
 Se trata de un Arduino muy similar al Arduino UNO R3 con enfoque minimalista a 3.3V a una frecuencia de trabajo de 8 Mhz, excelente para mantener el pequeño tamaño del CatSat, podríamos decir que es la “computadora de vuelo” de nuestro pequeño satélite.
 
-Getting Started [[2](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)[]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Getting Started [2]
 
-Datasheet [[3]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes) [[4]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Datasheet [3] [4]
 
 6.2.2.- Convertidor USB-Serial FTDI
 
@@ -62,7 +62,7 @@ Características:
 *   Comunicación: Digital
 *   Frecuencia de lectura: 0.5Hz
 
-Datasheet [[5]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Datasheet [5]
 
 6.2.4.- Sensor GY-87
 
@@ -86,7 +86,7 @@ Características:
 *   Voltaje: 3.3-5V
 *   Comunicación: I2C
 
-Datasheet [[6]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)[[7] [8]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Datasheet [6][7][8]
 
 6.2.5.- Módulo GPS L80
 
@@ -97,13 +97,13 @@ El GPS L80 es un circuito integrado de 15X15X4 mm con antena incluìda de alta s
 *   66 canales adquisicion, 22 ganeles de tracking
 *   Modo Balon para altas altitudes arriba de 80km
 
-Para saber más acerca de sistemas de Sistemas de navegacion por satelite (GNSS) consulte [[9]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Para saber más acerca de sistemas de Sistemas de navegacion por satelite (GNSS) consulte [9]
 
-Acerca del protocolo NMEA consulte [[10]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Acerca del protocolo NMEA consulte [10]
 
-DataSheet [[11]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+DataSheet [11]
 
-Documentación disponible en [[12]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Documentación disponible en [12]
 
 6.2.6.- Módulo RFM95
 
@@ -117,7 +117,7 @@ Figura 2: Pines de conexión módulo Lora
 *   Voltaje: 2.4-3.7V
 *   Comunicación: SPI
 
-DataSheet[[13]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+DataSheet[13]
 
 6.2.7.- Antena Dipolo omnidireccional 915 Mhz
 
@@ -130,7 +130,7 @@ Características:
 *   Largo de antena 16.9 cm (¼ de onda de 915 mhz)
 *   Impedancia 50 ohms
 
-DataSheet [[14]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+DataSheet [14]
 
 6.2.8.- Cargador bateria Lipo
 
@@ -143,7 +143,7 @@ Características:
 *   Voltaje de carga completa: 4.2V
 *   Indicador de Carga: Led rojo Red cargando, led verde carga completa
 
-DataSheet [[15]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+DataSheet [15]
 
 6.2.9.- Batería Lon-Litio
 
@@ -180,7 +180,7 @@ Modelo: T186
 *   Soporta memoria SD de hasta 32 GB
 *   Batería 1800mAh, independencia de hasta 17 hrs
 
-Referencia manual camara [[16]](http://es.slideshare.net/ignacioalanmorenoalvarez/uso-de-los-corchetes)
+Referencia manual camara [16]
 
 6.3.- Diagramas de la PCB
 
@@ -188,19 +188,19 @@ El CatSat1 está diseñado de tal manera que puedas colocar una tarjeta encima d
 
 Figura 3: Esquemático
 
-![MainBoard_PCB.png](export/assets/mainboardpcb.png)
+![MainBoard_PCB.png](/assets/mainboardpcb.png)
 
 Figura 4: Main Board
 
 Figura 5: Esquemático tarjeta sensores
 
-![Sensores PCB.png](export/assets/sensores_pcb.png)
+![Sensores PCB.png](/assets/sensores_pcb.png)
 
 Figura 6: Sensor Board
 
 Figura 7: Esquemático Telemetría
 
-![Telemetria_PCB.png](export/assets/telemetriapcb.png)
+![Telemetria_PCB.png](/assets/telemetriapcb.png)
 
 Figura 8: Telemetry Board
 
