@@ -1,6 +1,6 @@
 # CatSat I
 
-![IMG_20160906_170149043.jpg](/assets/Imagen 1.png)
+![IMG_20160906_170149043.jpg](https://raw.githubusercontent.com/wiki/ElectronicsCats/CatSat/assets/Imagen%201.png)
 
 
 Revisión 0.1 2016
