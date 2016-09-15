@@ -1,10 +1,12 @@
-# Wiki {#wiki}
+# CatSat I
 
 Revisión 0.1 2016
 
+by ElectronicaCats
+
+
 Manual
 
-![https://scontent-atl3-1.xx.fbcdn.net/t31.0-8/12657171_1692449917701307_2638364303080574747_o.png](export/assets/httpsscontent-atl3-1xxfbcdnne.png)
 
 CONTENIDO:
 
