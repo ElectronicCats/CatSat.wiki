@@ -3,7 +3,7 @@
 ![IMG_20160906_170149043.jpg](https://raw.githubusercontent.com/wiki/ElectronicsCats/CatSat/assets/Imagen%201.png)
 
 
-Revisión 0.7 September 2018
+Revisión 0.8 Nov 2018
 
 by ElectronicaCats
 
